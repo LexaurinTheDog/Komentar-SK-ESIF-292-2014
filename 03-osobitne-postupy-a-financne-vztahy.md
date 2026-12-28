@@ -454,6 +454,17 @@ Odsek 9 vymenúva **obsah správy** (kód, popis, porušené predpisy, čas vzni
 
 Príklad: Orgán auditu zistí pri audite, že prijímateľ zahrnul do žiadosti o platbu výdavky, ktoré nesúvisia s projektom. Ak nedá podnet riadiacemu orgánu, vypracuje správu o zistenej nezrovnalosti sám v informačnom monitorovacom systéme a riadiaci orgán informuje; ten potom rieši vysporiadanie s prijímateľom.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Sžfk/69/2020](https://obcan.justice.sk/content/public/item/1f79b74c-ebb9-4c06-95b0-f651b33f2605) — 28. 6. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Sžfk-69-2020.md)
+  > „Žalovaný vystupuje v pozícii orgánu verejnej správy, t.j. ako riadiaci orgán, ktorý zverené finančné zdroje spravuje s dohľadovým vrchnostenským oprávnením, ktoré mu vyplýva najmä z § 37 zák. č. 292/2014 Z.z.“
+  >
+  > „Účinná ochrana finančných záujmov na národnej úrovni spočíva najmä v zabezpečení: kontroly zákonnosti a správnosti operácií financovaných z fondov; účinnej ochrany proti podvodom, najmä pokiaľ ide o oblasti s vyššou mierou rizika, ktoré majú pôsobiť ako odstrašujúci prostriedok, so zreteľom na náklady a výnosy, ako aj primeranosť opatrení; predchádzania nezrovnalostiam a podvodom, ich zistenie a náprava; zavádzania účinných, odrádzajúcich a primeraných sankcií v súlade so všeobecne záväznými predpismi SR alebo právne záväznými predpismi EÚ; vymáhanie neoprávnene vyplatených súm vrátane prislúchajúcich úrokov z omeškania a prijatie účinných opatrení za účelom vrátenia finančných prostriedkov, podľa potreby aj na začatie súdneho konania.“
+- *NSS SR* [18SKomp/1/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 18. 6. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-18SKomp-1-2025.md)
+  > „Z ustálenej rozhodovacej praxe možno vyvodiť, že hmotne zachytené výsledky orgánov verejnej správy pri výkone dohľadových vrchnostenských oprávnení (kontrola, dohľad či dozor) sa v správnom súdnictve považujú za správne akty, ktoré majú len predbežnú povahu.“
+  >
+  > „Teda na účely poskytovania príspevku podľa zákona č. 292/2014 Z. z. ide napr. … o výzvu na vrátenie poskytnutého príspevku alebo jeho časti na predmet zákazky (§ 41 ods. 4 zákona č. 292/2014 Z. z.), správu o zistenej nezrovnalosti (§ 37 zákona č. 292/2014 Z. z.), ako aj o správu o zistených nedostatkoch z finančnej kontroly na mieste (zákon č. 357/2015 Z. z.).“
+
 ### § 38 — Účtovníctvo certifikačného orgánu, Pôdohospodárskej platobnej agentúry a platobnej jednotky
 
 **Znenie predpisu:**

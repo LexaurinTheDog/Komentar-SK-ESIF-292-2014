@@ -22,6 +22,13 @@ Odsek 2 vylučuje z pôsobnosti zákona pomoc a podporu poskytovanú podľa osob
 
 Príklad: Obec žiada o podporu z programu financovaného v predchádzajúcom programovom období. Postup sa riadi predpisom uvedeným v poznámke [1], nie týmto zákonom, aj keď by išlo o tie isté fondy.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [10Sžfk/33/2020](https://obcan.justice.sk/content/public/item/39aec15e-1e5d-420f-86f5-48d967f611ef) — 14. 12. 2021, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-10Sžfk-33-2020.md)
+  > „Z obsahu správnej žaloby, ako aj z obsahu súdneho spisu je totiž zrejmé, že nenávratný finančný príspevok bol žalobcovi poskytnutý v programovom období 2014 - 2020. Na právne vzťahy pri poskytovaní tohto príspevku v uvedenom programovom období sa vzťahujú ustanovenia zákona č. 292/2014 Z.z., ktorý upravuje príspevok poskytovaný z európskych štrukturálnych a investičných fondov (§ 1 ods. 1 zákona č. 292/2014 Z.z.).“
+  >
+  > „Je zrejmé, že právny režim zavedený pri poskytovaní nenávratného finančného príspevku z fondov Európskej únie pre programové obdobie 2007 - 2013 upravený zákonom č. 528/2008 Z.z. (§ 1 ods. 1 zákona č. 528/2008 Z.z.) bol nahradený právnou úpravou pre programové obdobie 2014 - 2021 v zákone č. 292/2014 Z.z.“
+
 ### § 2 — Európske štrukturálne a investičné fondy
 
 **Znenie predpisu:**

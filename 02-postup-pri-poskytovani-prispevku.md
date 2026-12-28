@@ -50,6 +50,13 @@ Odseky 5 až 7 ustanovujú **negatívne podmienky**: príspevok predstavujúci �
 
 Príklad: Spoločnosť, ktorej súd právoplatne uložil trest zákazu prijímať pomoc a podporu z fondov Európskej únie, podá žiadosť. Aj keby spĺňala všetky podmienky výzvy, žiadosť nemožno schváliť.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [18SKomp/1/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 18. 6. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-18SKomp-1-2025.md)
+  > „Súkromnoprávny charakter týchto vzťahov tkvie v zákonnej požiadavke poskytovania príspevku prijímateľovi na základe a v súlade s písomnou zmluvou uzatvorenou podľa § 269 ods. 2 zákona č. 513/1991 Zb. Obchodný zákonník (ak nie je prijímateľ a poskytovateľ tá istá osoba). Táto požiadavka je zakotvená v § 16 ods. 1 a § 25 zákona č. 292/2014 Z. z.. Obsahom zmluvy je úprava práv a povinností prijímateľa a poskytovateľa pri realizácii projektu, podmienky, splnením ktorých je viazané poskytnutie príspevku, tiež podmienky, za ktorých je poskytovateľ oprávnený od zmluvy odstúpiť alebo zmluvu vypovedať, prípadne aj zmluvná pokuta za porušenie zmluvných povinností.“
+  >
+  > „Uzavretiu zmluvy však musí predchádzať písomné rozhodnutie poskytovateľa o schválení žiadosti o poskytnutie nenávratného finančného príspevku, ktorú predkladá žiadateľ. Dané rozhodnutie má povahu rozhodnutia orgánu verejnej správy podľa § 3 ods. 1 písm. b) SSP.“
+
 ### § 16a — Zjednodušené vykazovanie výdavkov
 
 **Znenie predpisu:**
@@ -483,6 +490,13 @@ Odseky 7 až 9 upravujú **zabezpečenie a sankcie**: poskytovateľ môže od zm
 Odsek 10 ukladá pri podmienečne vratnom príspevku dohodnúť podmienky vrátenia a určiť, či sa vracia celý príspevok alebo jeho časť; na ďalšie použitie vrátených prostriedkov sa zákon nepoužije. Podľa odseku 11 sa zmluva na účely zákona o registri partnerov verejného sektora považuje za zmluvu s viacerými čiastkovými plneniami, čo má význam pre posudzovanie hraníc plnení rozhodných pre povinnosť zápisu.
 
 Príklad: Zmluva stanoví zmluvnú pokutu za oneskorené predloženie monitorovacej správy. Takáto dohoda je prípustná, ak za toto porušenie nehrozí finančná oprava ani iný postup podľa § 40 až § 45 či sankcia podľa zákona o rozpočtových pravidlách.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Sžfk/69/2020](https://obcan.justice.sk/content/public/item/1f79b74c-ebb9-4c06-95b0-f651b33f2605) — 28. 6. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Sžfk-69-2020.md)
+  > „Kasačný súd konštatuje, že je nepochybné, že v zmysle § 25 ods. 1 zákona č. 292/ 2014 Z.z. sa úspešnému žiadateľovi pomoc, resp. podpora poskytuje na základe súkromnoprávneho vzťahu, ktorý vychádza zo zmluvy uzavretej podľa § 269 ods. 2 Obchodného zákonníka. Poskytnutie príspevku na základe zmluvy je pritom viazané na splnenie podmienok dohodnutých v zmluve. Žalovaný vystupuje v pozícii orgánu verejnej správy, t.j. ako riadiaci orgán, ktorý zverené finančné zdroje spravuje s dohľadovým vrchnostenským oprávnením, ktoré mu vyplýva najmä z § 37 zák. č. 292/2014 Z.z.“
+- *NS SR* [3Obdo/22/2024](https://obcan.justice.sk/content/public/item/0b79c630-f5e5-4716-b3d0-b6402497cf90) — 26. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-22-2024.md)
+  > „Najvyšší súd podporne poukazuje aj na § 25 ods. 2 zákona č. 292/2014 Z. z. o príspevku poskytovanom z európskych štrukturálnych a investičných fondov a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, podľa ktorého právny nárok na poskytnutie príspevku vzniká nadobudnutím účinnosti zmluvy alebo nadobudnutím právoplatnosti rozhodnutia, ak je prijímateľ a poskytovateľ tá istá osoba a poskytnutie príspevku je viazané na splnenie podmienok dohodnutých v zmluve. Z uvedeného vyplýva, že pokiaľ žalobca splnil podmienky uvedené v Zmluve o poskytnutí NFP, už účinnosťou Zmluvy o poskytnutí NFP mu vznikol nárok na poskytnutie nenávratného finančného príspevku, žalobca bol oprávnený doručiť žalovanému žiadosť o platbu v zmysle uzatvorenej Zmluvy o poskytnutí NFP a uplatňovať voči žalovanému peňažný nárok vo výške oprávnených výdavkov.“
 
 ### § 25a — Osobitné ustanovenia k poskytovaniu dodatočného príspevku
 

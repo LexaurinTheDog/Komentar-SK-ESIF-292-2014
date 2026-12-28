@@ -84,6 +84,13 @@ Konštrukcia zabezpečuje, že o tom, či k porušeniu pravidiel verejného obst
 
 Príklad: Poskytovateľ zistí, že prijímateľ nezákonne vylúčil uchádzača s najnižšou cenou, a vyzve ho na vrátenie 25 % výdavkov na zákazku. Prijímateľ nevráti; poskytovateľ podá do 90 dní podnet úradu. Po potvrdení porušenia podá podnet správnemu orgánu, ktorý vydá rozhodnutie – exekučný titul pre pohľadávku z rozhodnutia (§ 3 ods. 1 písm. k)).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Sfk/45/2023](https://obcan.justice.sk/content/public/item/7c2782a5-9055-45cb-a8a1-a9d35b056842) — 24. 9. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-2Sfk-45-2023.md)
+  > „Výstup z kontroly verejného obstarávania je správa z kontroly obsahujúca žiadosť o vrátenie poskytnutého príspevku alebo jeho časti podľa § 41 ods. 1 zákona č. 292/2014 Z. z., ktorý je individuálnym správnym aktom, u ktorého ale absentuje donucovacia zložka výkonu verejnej moci. Inými slovami ide o výzvu na (dobrovoľné) plnenie oznámenej (nie uloženej) povinnosti.“
+  >
+  > „Pokiaľ však prijímateľ (žalobca) dobrovoľne nevráti vyžiadané finančné prostriedky tak zákon č. 292/2014 Z. z. v ustanoveniach § 41 ods. 2, 3 a ods. 5, 6, respektíve § 42 ods. 7 upravuje administratívny postup (konanie), ktorým bude prijímateľovi rozhodnutím uložená vymáhateľná povinnosť finančné prostriedky vrátiť a prípadne aj sankcia za porušenie pravidiel a postupov verejného obstarávania. V takomto nadväzujúcom administratívnom konaní má prijímateľ možnosť jednak obhájiť svoj postup pri verejnom obstarávaní, ako aj uplatňovať riadne opravné prostriedky, či sa domáhať súdneho prieskumu v správnom súdnictve.“
+
 ### § 42 — Vysporiadanie finančných vzťahov
 
 **Znenie predpisu:**
@@ -161,6 +168,16 @@ Odsek 7 upravuje postup, ak prijímateľ povinnosť nevysporiadal sám: poskytov
 Odseky 8 až 11 upravujú účty pri odvodoch za porušenie finančnej disciplíny (vrátane osobitného režimu pre užívateľov v národných projektoch Ústredia práce, sociálnych vecí a rodiny), vysporiadanie s rozpočtom Únie certifikačným orgánom a rozdelenie penále, z ktorého sa úrok z omeškania odvádza ako príjem Únie. Odsek 12 rozširuje pravidlá na partnera.
 
 Príklad: Prijímateľ zistí, že časť výdavkov z minulej platby bola neoprávnená. V najbližšej žiadosti o platbu navrhne započítanie; poskytovateľ so súhlasom po schválení certifikačným orgánom zníži ďalšiu platbu o túto sumu a prijímateľ nemusí nič posielať späť.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Sfk/101/2022](https://obcan.justice.sk/content/public/item/4b179c76-043a-487e-962c-320a94623329) — 28. 2. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-5Sfk-101-2022.md)
+  > „Takéto vzťahy je možné vysporiadavať v prvom rade dobrovoľne, na základe slobodne prejavenej vôle poskytovateľa príspevku a prijímateľa príspevku. Ustanovenie § 42 ods. 1 písm. a/ a b/ zákona č. 292/2014 Z.z. predpokladá vysporiadanie vzájomným započítaním. Takýto spôsob vysporiadania nesie v sebe komponent voľnosti na strane prijímateľa, pretože je podmienený jeho súhlasom [§ 42 ods. 2 písm. d/, ods. 3 uvedeného zákona].“
+  >
+  > „V tomto rozsahu by akty napádané sťažovateľom nemali charakter podkladu k nejakému verejnomocenskému konaniu a rozhodovaniu, ale vo svojej podstate a bez ohľadu na ich názov by boli aktami majúcimi podklad pre súkromnoprávny úkon.“
+  *Poznámka:* Aktuálne znenie § 42 ods. 2 písm. d) umožňuje aj jednostranné vzájomné započítanie poskytovateľom podľa § 42 ods. 4; záver o podmienenosti započítania súhlasom prijímateľa treba posudzovať s ohľadom na toto znenie.
+- *NSS SR* [2Sfk/45/2023](https://obcan.justice.sk/content/public/item/7c2782a5-9055-45cb-a8a1-a9d35b056842) — 24. 9. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-2Sfk-45-2023.md)
+  > „Pre úplnosť považuje kasačný súd za vhodné dodať, že ak prijímateľ dobrovoľne na základe výzvy nevráti príspevok alebo jeho časť, riadiaci orgán sa môže v zmysle § 42 ods. 7 zákona č. 292/2014 Z. z. domáhať vrátenia príspevku nielen cestou administratívneho konania, ale aj prostredníctvom civilnej žaloby podanej na súd podľa zákona č. 160/2015 Z. z. Civilný sporový poriadok.“
 
 ### § 43 — Vysporiadanie finančných vzťahov v rámci Európskeho poľnohospodárskeho fondu pre rozvoj vidieka
 
