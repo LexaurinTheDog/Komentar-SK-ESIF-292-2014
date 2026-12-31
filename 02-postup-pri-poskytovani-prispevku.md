@@ -498,6 +498,10 @@ Príklad: Zmluva stanoví zmluvnú pokutu za oneskorené predloženie monitorova
 - *NS SR* [3Obdo/22/2024](https://obcan.justice.sk/content/public/item/0b79c630-f5e5-4716-b3d0-b6402497cf90) — 26. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-22-2024.md)
   > „Najvyšší súd podporne poukazuje aj na § 25 ods. 2 zákona č. 292/2014 Z. z. o príspevku poskytovanom z európskych štrukturálnych a investičných fondov a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, podľa ktorého právny nárok na poskytnutie príspevku vzniká nadobudnutím účinnosti zmluvy alebo nadobudnutím právoplatnosti rozhodnutia, ak je prijímateľ a poskytovateľ tá istá osoba a poskytnutie príspevku je viazané na splnenie podmienok dohodnutých v zmluve. Z uvedeného vyplýva, že pokiaľ žalobca splnil podmienky uvedené v Zmluve o poskytnutí NFP, už účinnosťou Zmluvy o poskytnutí NFP mu vznikol nárok na poskytnutie nenávratného finančného príspevku, žalobca bol oprávnený doručiť žalovanému žiadosť o platbu v zmysle uzatvorenej Zmluvy o poskytnutí NFP a uplatňovať voči žalovanému peňažný nárok vo výške oprávnených výdavkov.“
 
+**Význam uzavretia zmluvy pre náhradu škody.** Pri rozhodovaní o nároku ministerstva v trestnom konaní najvyšší súd odlíšil rozhodovanie o žiadosti od vzťahu po uzavretí zmluvy. Zmluvnému vzťahu v posudzovanej veci priznal súkromnoprávny charakter. O zmluvnú úpravu sa oprel pri posudzovaní možnosti rozhodnúť o nároku poškodeného.
+
+*NS SR, rozsudok zo dňa 14. 4. 2020, [2To/2/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126898), ECLI:SK:NSSR:2020:9517100060.2.*
+
 ### § 25a — Osobitné ustanovenia k poskytovaniu dodatočného príspevku
 
 **Znenie predpisu:**

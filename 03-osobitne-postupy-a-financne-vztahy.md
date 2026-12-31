@@ -258,6 +258,10 @@ Odseky 4 až 6 obsahujú technické pravidlá: v rámci jedného projektu realiz
 
 Príklad: Prijímateľovi bola právoplatne uložená pokuta za nelegálne zamestnávanie štátnych príslušníkov tretích krajín 1. júna. Musí do 30 dní vrátiť všetky platby príspevku prijaté od 1. júna predchádzajúceho roka.
 
+**Vrátenie príspevku a nárok poškodeného.** Senát sa pri úvahe o povahe vzťahu odvolal aj na odseky 1, 2 a 5 spolu s § 25. Pravidlá vrátenia príspevku posudzoval v súvislosti s možnosťou priznať v trestnom konaní preukázanú škodu. Po odpočítaní podielu štátneho rozpočtu priznal 8 481,65 eura.
+
+*NS SR, rozsudok zo dňa 14. 4. 2020, [2To/2/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126898), ECLI:SK:NSSR:2020:9517100060.2.*
+
 ### § 34 — Záložné právo
 
 **Znenie predpisu:**
